@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure CloudFront + S3 Architecture</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <span class="badge">HTTPS • Edge Cached • Private Origin</span>
+    <h1>Amazon S3 + CloudFront CDN</h1>
+    <p>Delivered globally via AWS Edge Locations with Origin Access Control (OAC) securing a private S3 bucket.</p>
+    <div class="metrics">
+      <div class="box"><strong>Origin Security</strong><span>Private S3 (OAC Signed)</span></div>
+      <div class="box"><strong>Transport</strong><span>Enforced TLS / HTTPS</span></div>
+      <div class="box"><strong>Caching</strong><span>Edge TTL Optimized</span></div>
+    </div>
+    <button id="checkBtn">Verify Edge Delivery</button>
+    <p id="result"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
